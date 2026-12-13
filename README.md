@@ -100,16 +100,6 @@ For PyTorch, choose the installation command suitable for your operating system 
 
 > **Note:** Model training time depends on the hardware, dataset, and training configuration. A GPU is recommended for the Conditional GAN training.
 
-## Explanation Videos
-
-- **Task 1 — LSTM Stock Price Prediction:** [Watch video](https://drive.google.com/file/d/16H8lhnzB2ciitQ-Omvy5uQc-xHOuEb5_/view?usp=sharing)
-- **Task 2 — Autoencoder Dimensionality Reduction:** [Watch video](https://drive.google.com/file/d/1LGdwfhCtZ3ywlb3gY5QN5RoQjcwP-t_f/view?usp=sharing)
-- **Task 3 — Conditional GAN Image Generation:** [Watch video](https://drive.google.com/file/d/1zLUfltoJrfqwmjrVYy2ZQxagx8yepEeJ/view?usp=sharing)
-
-## References
-
-- Noever, D., & Miller Noever, S. (2021). *Overhead-MNIST*. [Research paper](https://arxiv.org/pdf/2102.04266).
-- Goodfellow, I., et al. (2014). *Generative Adversarial Nets*. The foundational GAN paper.
 
 ---
 
