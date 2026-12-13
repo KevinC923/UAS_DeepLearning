@@ -100,7 +100,3 @@ For PyTorch, choose the installation command suitable for your operating system 
 
 > **Note:** Model training time depends on the hardware, dataset, and training configuration. A GPU is recommended for the Conditional GAN training.
 
-
----
-
-This repository was developed as part of a Deep Learning final semester project.
